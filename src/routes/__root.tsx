@@ -177,6 +177,7 @@ function RootShell({ children }: { children: ReactNode }) {
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
+        gtag('config', 'G-PS7BMQB08K');
         </script>
         <HeadContent />
       </head>
